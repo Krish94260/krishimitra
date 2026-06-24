@@ -1,0 +1,56 @@
+# langchain==0.2.16
+# langchain-community==0.2.16
+# langchain-openai==0.1.23
+
+# faiss-cpu==1.9.0.post1
+# sentence-transformers==3.1.1
+# fastapi==0.115.0
+# uvicorn==0.30.6
+# pydantic==2.9.2
+# python-dotenv==1.0.1
+# pandas==2.2.3
+# numpy==1.26.4
+# scikit-learn==1.5.2
+# langdetect==1.0.9
+# deep-translator==1.11.4
+# pytest==8.3.3
+# httpx==0.27.2
+# openai==1.47.0
+
+# ---------------------------------------------------------------------------
+# Core LangChain (modern versions)
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-groq
+
+# Vector store
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# API
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# Data
+pandas
+numpy
+
+# ML
+scikit-learn
+
+# Language
+langdetect
+deep-translator
+
+# Testing
+pytest
+httpx
+
+# LLM providers (keep both)
+openai
+groq

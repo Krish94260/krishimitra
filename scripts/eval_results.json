@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What is the treatment for yellow mosaic virus in soybean?",
+    "answer": "सोयाबीन पिकामध्ये पिवळ्या मोझॅक व्हायरसचे नियंत्रण करण्यासाठी इमिडाक्लोप्रिड १७.८ एसएल @ ०.५ मिली/ली (पेरणीनंतर १५, ३० आणि ४५ दिवसांनी ३ फवारण्या) ही एक प्रभावी उपचारपद्धती आहे.",
+    "precision_at_k": 0.8,
+    "relevant_chunks": 4,
+    "total_chunks": 5,
+    "faithfulness_score": 1.0,
+    "faithfulness_reason": "The AI's answer is directly supported by the context, as it is a verbatim copy of the answer provided for the same question in the context.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides a treatment method for yellow mosaic virus in soybean, but does not explain the virus itself or its effects, which might be considered a minor part of the question."
+  },
+  {
+    "question": "How to control late blight in potato crop?",
+    "answer": "महोदय, आलू की फसल में पछेती झुलसा रोग को नियंत्रित करने के लिए कवकनाशी Mancozeb 75%WP, का 400 ग्राम प्रति एकड़ 200 लीटर पानी में घोलकर छिड़काव करें।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 1.0,
+    "faithfulness_reason": "The answer is a direct copy of the context, with no additions or modifications, indicating perfect faithfulness.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides a specific method to control late blight in potato crop, but lacks additional information or context that might be considered minor parts of the question."
+  },
+  {
+    "question": "My wheat crop has rust disease. What should I do?",
+    "answer": "श्रीमान जी, आपकी गेहूँ की फसल में रोग के लक्षण दिखाई दे रहे हैं। इसके उपचार हेतु मैंकोजेब 75 %WP (डाईथेन एम-45) की 2.0 किलोग्राम मात्रा एवं स्ट्रैप्टोसाइक्लीन की 15 ग्रा0 मात्रा को 600-700 ली0 पानी में घोलकर प्रति हेक्टेयर की दर से छिड़काव करें।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "The answer mostly follows the context, but the specific formulation and some minor details are not directly supported by the provided context, suggesting some minor additions from general knowledge.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides a specific treatment plan for wheat rust disease, but does not explain the cause or prevention of the disease, which is a minor part of the question."
+  },
+  {
+    "question": "What causes leaf curl in cotton and how to treat it?",
+    "answer": "कपास में पत्ती मरोड़ रोग (लीफ कर्ल रोग) सफ़ेद मक्खी से फैलता है। इसकी रोकथाम हेतु 400 मिली रोगोर (डाईमेथोएट 30 ई.सी) या 500 मिली मेटासिस्टोक्स (ऑक्सीडेमेटॉन मिथाइल 25 ई.सी) या 40 मिली कोन्फीड़ोर (इमिडाक्लोप्रिड 200 SL) या 40 ग्राम एकतारा (थाईमेथोक्सम 25% डब्ल्यू जी.) या 80 ग्राम उलाला (फ्लॉनिकामिड़ 50 ई.सी) को 200 लीटर पानी में मिलाकर प्रति एकड़ स्प्रे करें।",
+    "precision_at_k": 0.6,
+    "relevant_chunks": 3,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "Most statements are supported by the context, but the AI has added some minor details not explicitly mentioned in the context, such as the specific quantities of each pesticide and the addition of Ulala (Flonicamid 50 EC) which is not mentioned in the context.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides information on how to treat leaf curl in cotton, but it does not explain what causes it."
+  },
+  {
+    "question": "How to control aphids in mustard crop?",
+    "answer": "सरसों की फसल में माहू को नियंत्रित करने के लिए फिप्रोनिल 40% + इमिडाक्लोप्रिड 40% डब्ल्यूजी दवा की 7-8 ग्राम की मात्रा को प्रति पंप के हिसाब से और 70-80 ग्राम प्रति एकड़ छिडकाव करे।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "Most statements are supported by the context, but the exact dosage and application rate of Fipronil 40% + Imidacloprid 40% WG are not explicitly mentioned in the context, suggesting minor additions from general knowledge.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides a specific method to control aphids in mustard crop, but lacks general information or context about the treatment."
+  },
+  {
+    "question": "What pesticide should I use for stem borer in rice?",
+    "answer": "धान की फसल में तना कीट (स्टेम बोरर) के लिए कीटनाशक दवा का प्रयोग करने के लिए, आप कार्बोफुरन 4% ग्रैन्युल्स (कार्बोफुरन 4%) दवा का 1.25 किलोग्राम प्रति हेक्टेयर की दर से बुवाई के 15-20 दिनों के बाद छिड़काव कर सकते हैं।",
+    "precision_at_k": 0.0,
+    "relevant_chunks": 0,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "The AI's answer is mostly supported by the context, but it adds specific application rate and timing details not explicitly mentioned in the context.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides a specific pesticide recommendation for stem borer in rice, but lacks information on alternative options or additional control methods."
+  },
+  {
+    "question": "How to prevent whitefly attack in tomato?",
+    "answer": "टमाटर की फसल में सफेद मक्खी के हमले को रोकने के लिए, आप निम्नलिखित उपाय कर सकते हैं:\n\n1. फसल को नियमित रूप से जांचें और सफेद मक्खी के लक्षणों को पहचानें।\n2. फसल के आसपास के क्षेत्र में पानी का स्तर नियंत्रित रखें और फसल को अधिक पानी न दें।\n3. सफेद मक्खी के हमले के लिए पाइरीप्रॉक्सीफेन 8% + डाइनोटफ्यूरान 5% + डायफेन्थियुरान 18% SC (RONFEN) दवा का उपयोग करें।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 0.4,
+    "faithfulness_reason": "The answer includes some statements not directly supported by the context, such as the recommendation to control the whitefly population by controlling water levels, which is not mentioned in the provided context.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides methods to prevent whitefly attack in tomato, but lacks information on the causes and general prevention strategies."
+  },
+  {
+    "question": "What is the recommended fertilizer dose for wheat in Punjab?",
+    "answer": "मुझे इस सवाल का जवाब डेटाबेस में नहीं मिला। कृपया 1551 (किसान कॉल सेंटर) पर कॉल करें।",
+    "precision_at_k": 0.8,
+    "relevant_chunks": 4,
+    "total_chunks": 5,
+    "faithfulness_score": 0.0,
+    "faithfulness_reason": "The AI's answer ignores the provided context and suggests calling a helpline, which is not supported by the given information.",
+    "relevancy_score": 0.0,
+    "relevancy_reason": "The answer does not provide any information about the fertilizer dose for wheat in Punjab, instead it suggests calling a hotline for more information."
+  },
+  {
+    "question": "How much urea should I apply to paddy per acre?",
+    "answer": "किसान भाई धान की फसल में 30-35 किग्रा यूरिया प्रति एकड़ में डालना चाहिए।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "The answer is mostly supported by the context, but it does not specify the timing of urea application, which is mentioned in other context snippets.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides the recommended amount of urea for paddy per acre, but lacks units for the measurement (kg or lbs) and context for the range (30-35 kg)."
+  },
+  {
+    "question": "What is the best time to apply DAP fertilizer in sugarcane?",
+    "answer": "गन्ने में डीएपी खत का सबसे अच्छा समय लागणीच्या वेळी और फिर लागणीनंतर ६ ते ८ आठवड्यांनी देना चाहिए.",
+    "precision_at_k": 0.6,
+    "relevant_chunks": 3,
+    "total_chunks": 5,
+    "faithfulness_score": 0.4,
+    "faithfulness_reason": "The answer partially matches the context, but the specific timing of 6-8 weeks after planting is not directly supported by the provided context, suggesting possible hallucination.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides the best time to apply DAP fertilizer in sugarcane, but does not specify the exact reason or benefits of this timing."
+  },
+  {
+    "question": "How many times should I irrigate wheat crop in winter?",
+    "answer": "गेहूं की फसल के लिए सर्दियों में पानी की आवश्यकता होती है, लेकिन अधिक पानी देने से फसल को नुकसान हो सकता है। सर्दियों में गेहूं की फसल को 2-3 बार पानी देना पर्याप्त होता है, लेकिन यह पानी की मात्रा और मिट्टी की गुणवत्ता पर निर्भर करता है। आमतौर पर, गेहूं की फसल को 30-40 सेमी पानी देना पर्याप्त होता है।",
+    "precision_at_k": 0.0,
+    "relevant_chunks": 0,
+    "total_chunks": 5,
+    "faithfulness_score": 0.4,
+    "faithfulness_reason": "The answer mentions specific water depth (30-40 cm) and frequency (2-3 times) which are not directly supported by the context, indicating possible hallucination.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides general guidelines for irrigating wheat in winter, but lacks specific details on how to determine the optimal frequency and amount of water based on soil quality."
+  },
+  {
+    "question": "What is drip irrigation and is it suitable for cotton?",
+    "answer": "कपास पिकासाठी ड्रिप सिंचाई उपयुक्त आहे. ड्रिप सिंचाई ही एक प्रक्रिया आहे ज्यामध्ये पाणी व्यासक्त पंपद्वारे पाणी पातळीवर पोहोचवले जाते आणि त्याचा वापर पिकांना पाणी देण्यासाठी केला जातो. ही प्रक्रिया पाणी वापरण्यात अत्यंत कार्यक्षम आहे आणि पाणी किंवा उर्वरित पोषक तत्वांचा अपव्यय कमी करते. कपास पिकासाठी ड्रिप सिंचाईचा वापर करण्याचे काही फायदे आहेत, जसे की:\n\n- पाणी वापरण्यात कार्यक्षम\n- पोषक तत्वांचा अपव्यय कमी\n- पिकांना पर्याप्त पाणी पोहोचवणे सोपे\n\nहालांकि, ड्रिप सिंचाईचा वापर करण्यासाठी पिकांना पर्याप्त नमी असणे आवश्यक आहे. कपास पिकासाठी पर्याप्त नमी असणे आवश्यक आहे आणि ड्रिप सिंचाईचा वापर करण्यासाठी पिकांना पर्याप्त पाणी पोहोचवणे आवश्यक आहे.",
+    "precision_at_k": 0.6,
+    "relevant_chunks": 3,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "Most statements are supported by the context, but the answer also includes general knowledge about the benefits of drip irrigation and the importance of sufficient moisture for cotton, which are not directly mentioned in the context.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer mostly addresses the question, providing information about drip irrigation and its suitability for cotton, but misses the initial question of what drip irrigation is."
+  },
+  {
+    "question": "What is PM-KISAN scheme and who is eligible?",
+    "answer": "प्रधानमंत्री किसान सम्मान निधि योजना (पीएम किसान) एक सरकारी योजना है जिसका उद्देश्य किसानों को आर्थिक सहायता प्रदान करना है। इस योजना के तहत, किसानों को प्रति वर्ष 6,000 रुपये की आर्थिक सहायता प्रदान की जाती है, जो 2,000 रुपये की तीन किस्तों में दी जाती है। इस योजना के लिए किसानों को पात्र होने के लिए कुछ शर्तें हैं, जैसे कि वे भूमि स्वामी होने चाहिए, उनकी आयु 18 वर्ष से अधिक होनी चाहिए, और वे भारत के नागरिक होने चाहिए।",
+    "precision_at_k": 0.6,
+    "relevant_chunks": 3,
+    "total_chunks": 5,
+    "faithfulness_score": 0.4,
+    "faithfulness_reason": "The answer includes claims about the eligibility criteria (age, land ownership, and citizenship) that are not directly supported by the context, suggesting possible hallucination.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer mostly answers the question by explaining the PM-KISAN scheme and its benefits, but misses the specific eligibility criteria, which is only partially mentioned."
+  },
+  {
+    "question": "How can I apply for Kisan Credit Card?",
+    "answer": "श्रीमान जी, किसान क्रेडिट कार्ड बनवाने के लिए आप बैंक की मुख्य शाखा में संपर्क करें या अपनी शिकायत सीएम हेल्पलाइन नंबर-1076 पर करें।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "The answer mostly follows the context, but adds a minor detail about the CM helpline number which is not directly mentioned in the context, suggesting some general knowledge addition.",
+    "relevancy_score": 0.4,
+    "relevancy_reason": "The answer provides some relevant information about contacting the bank, but it does not directly address the application process for the Kisan Credit Card."
+  },
+  {
+    "question": "What is the MSP for wheat in 2024?",
+    "answer": "मुझे इस सवाल का जवाब डेटाबेस में नहीं मिला। कृपया 1551 (किसान कॉल सेंटर) पर कॉल करें।",
+    "precision_at_k": 0.4,
+    "relevant_chunks": 2,
+    "total_chunks": 5,
+    "faithfulness_score": 0.0,
+    "faithfulness_reason": "The AI's answer ignores the context entirely and provides a generic response, suggesting the user call a helpline, which is unrelated to the question about MSP for wheat in 2024.",
+    "relevancy_score": 0.0,
+    "relevancy_reason": "The answer does not provide any information about the MSP for wheat in 2024, instead suggesting an alternative contact method."
+  },
+  {
+    "question": "What are the best practices for organic farming of vegetables?",
+    "answer": "श्रीमान जी, जैविक खेती में सब्जियों की खेती के लिए सर्वोत्तम प्रथाओं में से एक है फसल चक्र का पालन करना। इसके अलावा, हरी खाद, कम्पोस्ट, और जैविक कीटनाशकों का उपयोग करके कीट व्याधि को नियंत्रित करना भी एक अच्छी प्रथा है। इसके अलावा, मिट्टी की उर्वरा शक्ति को बनाए रखने के लिए नियमित रूप से मिट्टी का परीक्षण करना और आवश्यकतानुसार उर्वरकों का उपयोग करना भी महत्वपूर्ण है।",
+    "precision_at_k": 0.6,
+    "relevant_chunks": 3,
+    "total_chunks": 5,
+    "faithfulness_score": 0.5,
+    "faithfulness_reason": "Parse error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kvajaphrfyk8240f6yes1zr0` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4742, Requested 1260. Please try again in 20ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides mostly relevant information about organic farming practices, but misses specific details about vegetable farming, such as crop selection and rotation, soil preparation, and irrigation management."
+  },
+  {
+    "question": "How to increase soil fertility naturally?",
+    "answer": "मिट्टी की उर्वरा शक्ति बढ़ाने के लिए कई तरीके हैं। इसमें जैविक खाद, फसल अवशेषों का प्रयोग, हरी खाद, मिट्टी का पीएच सुधारना, और संतुलित उर्वरकों का उपयोग शामिल हैं। आप अपने खेत में गोबर की सड़ी हुई कंपोस्ट देसी खाद और हरी खादों की बुवाई करके पलटाई करा सकते हैं। इससे आपकी मिट्टी की उर्वरा शक्ति बढ़ेगी।",
+    "precision_at_k": 1.0,
+    "relevant_chunks": 5,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "Most statements are supported by the context, but minor additions and slight variations of existing information suggest some general knowledge and minor hallucination.",
+    "relevancy_score": 1.0,
+    "relevancy_reason": "The answer directly lists various methods to increase soil fertility naturally, providing a complete solution to the question."
+  },
+  {
+    "question": "गेहूं की फसल में पीला रतुआ रोग का उपचार क्या है?",
+    "answer": "गेहूं की फसल में पीला रतुआ रोग का उपचार करने के लिए आप निम्नलिखित उपाय कर सकते हैं:\n\n1. **फसल की नियमित जांच करें**: पीला रतुआ रोग के लक्षणों की नियमित जांच करें और यदि कोई लक्षण दिखाई दें, तो तुरंत उपचार शुरू करें।\n2. **फसल को साफ रखें**: फसल को साफ और सूखा रखें ताकि रोगाणु पैदा न हों।\n3. **नासी दवा का प्रयोग करें**: खरपतवार नासी दवा का प्रयोग करें जो पीला रतुआ रोग के लिए प्रभावी होती है। इसका उपयोग 10-15 दिनों के अंतराल पर 2-3 बार करें।\n\nनासी दवा का उपयोग करने से पहले कृपया निर्देशों को ध्यान से पढ़ें और सुनिश्चित करें कि आप इसका सही तरीके से उपयोग कर रहे हैं।\n\nमुझे उम्मीद है कि यह जानकारी आपके लिए उपयोगी होगी।",
+    "precision_at_k": 0.0,
+    "relevant_chunks": 0,
+    "total_chunks": 5,
+    "faithfulness_score": 0.7,
+    "faithfulness_reason": "Most statements are supported by the context, but the answer also includes general knowledge about the importance of following instructions when using a pesticide, which is not directly mentioned in the context.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer provides a list of steps to treat पीला रतुआ रोग in गेहूं की फसल, but lacks detailed information about the disease itself."
+  },
+  {
+    "question": "टमाटर की पत्तियां पीली हो रही हैं, क्या करें?",
+    "answer": "श्रीमान जी टमाटर की पत्तियां पीली होने के लिए आप माइक्रोन्यूट्रिएंट सड़ी गोबर की खाद में मिलाकर डाल दें और गुड़ाई कर दें।",
+    "precision_at_k": 0.2,
+    "relevant_chunks": 1,
+    "total_chunks": 5,
+    "faithfulness_score": 0.4,
+    "faithfulness_reason": "The answer mentions 'माइक्रोन्यूट्रिएंट सड़ी गोबर की खाद' which is supported by the context, but the specific mention of 'गुड़ाई कर दें' is not directly supported by any of the previous answers, indicating possible hallucination.",
+    "relevancy_score": 0.4,
+    "relevancy_reason": "यह जवाब टमाटर की पत्तियों के पीले होने के कारण को नहीं बताता है, लेकिन एक संभावित समाधान प्रदान करता है"
+  },
+  {
+    "question": "I filed a complaint about PM-KISAN payment not received. Which ministry should I contact?",
+    "answer": "आपकी शिकायत के लिए आप कृषि मंत्रालय के पास संपर्क कर सकते हैं। आप 1551 (किसान कॉल सेंटर) पर कॉल करके अपनी शिकायत दर्ज करा सकते हैं और उनके माध्यम से कृषि मंत्रालय को संपर्क कर सकते हैं।",
+    "precision_at_k": 0.0,
+    "relevant_chunks": 0,
+    "total_chunks": 5,
+    "faithfulness_score": 0.4,
+    "faithfulness_reason": "The answer mentions the 'kisan call center' and 'kisan ministry', which are not directly supported by the context, indicating possible hallucination.",
+    "relevancy_score": 0.7,
+    "relevancy_reason": "The answer correctly identifies the ministry to contact but misses the specific department within the ministry that handles PM-KISAN payment issues."
+  }
+]
